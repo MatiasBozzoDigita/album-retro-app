@@ -1,0 +1,16 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Cada cuenta es usuario@CODIGO.albumretro.app y solo puede leer y escribir su propio álbum.
+    function esDelAlbum(aid) {
+      return request.auth != null &&
+        request.auth.token.email.matches('^[a-z0-9]+@' + aid + '[.]albumretro[.]app$');
+    }
+    match /albums/{aid} {
+      allow read, write: if esDelAlbum(aid);
+      match /{document=**} {
+        allow read, write: if esDelAlbum(aid);
+      }
+    }
+  }
+}
