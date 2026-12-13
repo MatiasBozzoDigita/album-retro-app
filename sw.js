@@ -1,5 +1,5 @@
 // Service worker: la app abre aunque la conexión esté lenta, y siempre busca la versión nueva primero.
-const CACHE = 'albumretro-v1';
+const CACHE = 'albumretro-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
