@@ -37,6 +37,12 @@ Mensaje para copiar y pegar:
 >
 > Para instalarla como app: abre el link en Chrome → menú ⋮ → "Agregar a pantalla de inicio".
 > En la pestaña **TALLER** cambias las temáticas, los nombres y rarezas de las láminas, subes las fotos, eliges las fechas especiales y escribes la carta de bienvenida.
+>
+> 📘 Te adjunto una guía con todos los pasos.
+
+## 4. Adjunta la guía
+
+Envía junto al mensaje el PDF `Guia-Album-Retro.pdf`. Responde la mayoría de las dudas del cliente.
 
 ## Si alguien olvida su contraseña
 
