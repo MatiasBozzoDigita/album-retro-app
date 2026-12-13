@@ -8,7 +8,7 @@
 
 ## 2. Crea las dos cuentas en Firebase
 
-1. Entra a console.firebase.google.com → proyecto `album-retro-ventas`.
+1. Entra a console.firebase.google.com → proyecto `album-retro-mbdigital`.
 2. Menú izquierdo → **Authentication** → pestaña **Users** → **Agregar usuario**.
 3. Correo: `usuario@codigo.albumretro.app`. Por ejemplo: `ana@perezsoto.albumretro.app`.
 4. Contraseña: la que inventaste → **Agregar usuario**.
