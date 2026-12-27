@@ -2059,7 +2059,8 @@ function welcomeFlow(preview){
   $('lachg').onclick=()=>{$('laknown').hidden=true;$('lalbl').hidden=false;$('la').value='';$('la').focus();};}
 $('loginform').addEventListener('submit',async e=>{
   e.preventDefault();ac();
-  const a=slug($('la').value),u=slug($('lu').value),pw=$('lp').value,err=$('lerr'),btn=$('lbtn');
+  const raw=$('lu').value.trim().toLowerCase(),at=raw.indexOf('@');   /* acepta "joaquin" o el correo completo */
+  const dom=at>=0?raw.slice(at+1).split('.')[0]:'',a=slug(dom||$('la').value),u=slug(at>=0?raw.slice(0,at):raw),pw=$('lp').value,err=$('lerr'),btn=$('lbtn');
   err.textContent='';
   if(!a){err.textContent='Escribe el código de tu álbum.';sfx.no();return;}
   if(!u){err.textContent='Escribe tu usuario.';sfx.no();return;}
@@ -2121,7 +2122,7 @@ onAuthStateChanged(auth,async user=>{
   $('login').hidden=true;$('app').hidden=true;$('title').hidden=false;renderTitle();render();startAll();
 });
 
-const APP_VERSION='1.1';
+const APP_VERSION='1.2';
 if('serviceWorker' in navigator){
   const had=!!navigator.serviceWorker.controller;let reloaded=false;
   navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!reloaded){reloaded=true;location.reload();}});
